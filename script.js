@@ -1680,7 +1680,7 @@ var data = [
 
      {
     "id": "169",
-        "Rua": "CARDOSO PIMENTEL (CP)",
+        "Rua": "CARDOSO PIMENTEL (CP) - 1531 a 1833",
         "Bairro": "Belo Alto",
         "Medico": "BRUNO",
         "Enfermeira": "Milene",
