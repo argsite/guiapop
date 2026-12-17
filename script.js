@@ -1233,6 +1233,19 @@ var data = [
         "Micro": "5 - KAREN",
         "CEP": "18542-064",
     },
+
+    {
+        "id": "",
+        "Rua": "CARDOSO PIMENTEL (CP) - LADO ÍMPAR - 985 a 1499",
+        "Bairro": "Residencial Bepim",
+        "Medico": "GEISA",
+        "Enfermeira": "Luana",
+        "Equipe": "OURO",
+        "Micro": "2 - DESCOBERTA",
+        "CEP": "18545-090",
+        "Posto": "POPULAR"
+    },
+    
     {
         "id": "123",
         "Rua": "CERQUILHO",
